@@ -5,8 +5,8 @@
     "notes": "Downloads move to the tool's Confluence page (sign-in needed). From 1.0.5 the version check reads that page; this version also adds a File / Help menu bar."
   },
   "electron": {
-    "version": "0.4.0",
-    "url": "https://github.com/lukehsieh-gacha/TestdataUploader.Releases/releases/tag/electron-v0.4.0",
-    "notes": "Checks for a new version at start and offers to open the download page; light theme backgrounds are tinted teal."
+    "version": "0.6.0",
+    "url": "https://github.com/lukehsieh-gacha/TestdataUploader.Releases/releases/tag/electron-v0.6.0",
+    "notes": "Preview pane with the full TestdataGen output of the selected items, a stacked layout with resizable panes, and automatic Rng mode for logs without seeds."
   }
 }
